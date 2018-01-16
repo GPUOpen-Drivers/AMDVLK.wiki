@@ -1,3 +1,15 @@
+## 2018-1-16 update
+* Fix dEQP-VK.api.external.semaphore.opaque_fd.signal_wait_import_permanent
+* Fix dEQP-VK.spirv_assembly.instruction.compute.image_sampler.imagefetch.* hang  issue.
+* Pass image format list to PAL to allow enabling DCC for certain cases.
+* llpc: Use llvm build's llvm-as and llvm-link to save driver build time  
+* llpc: update merged shader implementation
+* Get rid of unnecessary synchronization for present jobs.
+* Fix a couple of asserts when loading llvm-generated ELF
+* [PAL Util] Enhancements for containers.
+* Fix PalAlert when create null ps
+
+
 ## 2018-1-8 update
 * Enable VK_EXT_global_priority extension when libdrm version >= 3.22
 * Enable VK_KHR_MAINTENANCE2 extension
