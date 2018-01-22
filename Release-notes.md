@@ -1,3 +1,12 @@
+## 2018-1-22 update
+* Implement VK_AMD_buffer_marker extension
+* Implement VK_EXT_debug_report extension
+* Pass layout to InitImmutableDescriptors(). This removes 80% of the time in DescriptorSet::Reassign()
+* Calculate location of bindings for descriptor set layout to avoid a memory lookup
+* Disable depth clamping when enableDepthClamp is set to false
+* Fix CTS dEQP-VK.tessellation.shader_input_output.barrier failure, simplify the TessFactorToBuffer offset calculation
+* Fix CTS dEQP-VK.glsl.440.linkage.varying.component group testing failure
+
 ## 2018-1-16 update
 * Fix dEQP-VK.api.external.semaphore.opaque_fd.signal_wait_import_permanent
 * Fix dEQP-VK.spirv_assembly.instruction.compute.image_sampler.imagefetch.* hang  issue.
@@ -9,7 +18,6 @@
 * [PAL Util] Enhancements for containers.
 * Fix PalAlert when create null ps
 
-
 ## 2018-1-8 update
 * Enable VK_EXT_global_priority extension when libdrm version >= 3.22
 * Enable VK_KHR_MAINTENANCE2 extension
@@ -17,7 +25,6 @@
 * LLPC refine
 
 ## 2017-12-28 update
-
 * Fix a bug when multiple devices access the same shader cache disk file, create internal shader cache instance per gfxip 
 * Fix compile error with GCC7.2
 * Fix Dynamic WaveLimits for Graphics Pipelines
