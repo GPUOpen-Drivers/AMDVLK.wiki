@@ -1,7 +1,19 @@
+## 2018-2-1 update
+* Implement the VK_EXT_external_memory_host extension
+* Fix some issues of AMD_gpu_shader_half_float extension.
+* Bug fix and enhancement for gfx9 merged shader support
+* Refine the implementation of VK_EXT_debug_report extension
+* Add Gfx9 support for dynamic indexing of descriptor range value.
+* Enhancement for on-chip GS support, passes CTS dEQP-VK.geometry.* group testing with on-chip GS
+* Fix an issue that LLPC always creates new context when compiling shader with multi thread
+* Split the sync object support from semaphore
+* Fix default compiler warnings for clang 5.
+* Fix an crash issue in LLVM for subrange join unreachable
+
 ## 2018-1-22 update
 * Implement VK_AMD_buffer_marker extension
 * Implement VK_EXT_debug_report extension
-* Pass layout to InitImmutableDescriptors(). This removes 80% of the time in DescriptorSet::Reassign()
+* Pass layout to InitImmutableDescriptors(), removes 80% of the time in DescriptorSet::Reassign()
 * Calculate location of bindings for descriptor set layout to avoid a memory lookup
 * Disable depth clamping when enableDepthClamp is set to false
 * Fix CTS dEQP-VK.tessellation.shader_input_output.barrier failure, simplify the TessFactorToBuffer offset calculation
