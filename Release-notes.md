@@ -1,5 +1,4 @@
 ## 2018-2-9 update
-
 * Implement VK_EXT_external_memory_host extension,  enable the extension by default
 * Enhance on-chip GS support
 * Avoiding redundant lookups of Pal::ICmdBuffer* in GraphicsPipeline::BindToCmdBuffer()
@@ -10,8 +9,6 @@
 * Fix the crash caused by Mismatch of OpName on entry point and OpEntryPoint name  
 * LLPC: Remove print module in each pass, move verify module to debug build
 * LLPC: Stop AShr and LShr from having exact flag set in SPIRV translation
-
-
 * Add streaming Perf counter support in PAL for gfxip-9
 * Implement optimal sharing 
 * Expose texture 3D PRTs for queryable tile shapes for GFX 7/8
@@ -21,8 +18,6 @@
 * Unbinds vertex buffers when binding a new pipeline
 * Fix issue when running with mode setting driver
 * Fix issue when running on XWayland
-
-
 * Upgrade LLVM to new code base
 
 ## 2018-1-22 update
