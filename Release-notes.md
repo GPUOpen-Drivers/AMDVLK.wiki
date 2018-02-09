@@ -1,14 +1,26 @@
-## 2018-2-1 update
-* Implement the VK_EXT_external_memory_host extension
-* Fix some issues of AMD_gpu_shader_half_float extension.
-* Bug fix and enhancement for gfx9 merged shader support
-* Refine the implementation of VK_EXT_debug_report extension
-* Add Gfx9 support for dynamic indexing of descriptor range value.
-* Enhancement for on-chip GS support, passes CTS dEQP-VK.geometry.* group testing with on-chip GS
-* Fix an issue that LLPC always creates new context when compiling shader with multi thread
-* Split the sync object support from semaphore
-* Fix default compiler warnings for clang 5.
-* Fix an crash issue in LLVM for subrange join unreachable
+## 2018-2-9 update
+* Implement VK_EXT_external_memory_host extension,  enable the extension by default
+* Enhance on-chip GS support
+* Avoiding redundant lookups of Pal::ICmdBuffer* in GraphicsPipeline::BindToCmdBuffer().
+* Save PAL pipeline hash when pipeline is created.
+* Device group: trim the number of structs returned from EnumeratePhysicalDeviceGroups
+* Cleanup and remove redundant code for ImageToBuffer and ImageToImage copies as the two step copies are detected and handled in PAL for SDMA queues
+* Remove deprecated metadata PsRunsAtSampleRate
+* Fix the crash caused by Mismatch of OpName on entry point and OpEntryPoint name  
+* LLPC: Remove print module in each pass, move verify module to debug build
+* LLPC: Stop AShr and LShr from having exact flag set in SPIRV translation
+
+* Add streaming Perf counter support in PAL for gfxip-9
+* Implement optimal sharing 
+* Expose texture 3D PRTs for queryable tile shapes for GFX 7/8
+* Update GetMaxGpuMemoryAlignment to account for metadata alignment
+* Reduce the number of small surfaces that need CMASK or DCC.
+* Improve efficiency of MsaaState::SetCentroidPriorities()
+* Unbinds vertex buffers when binding a new pipeline
+* Fix issue when running with mode setting driver
+* Fix issue when running on XWayland
+
+* Upgrade LLVM to new code base
 
 ## 2018-1-22 update
 * Implement VK_AMD_buffer_marker extension
