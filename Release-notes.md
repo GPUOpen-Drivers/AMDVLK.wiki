@@ -1,4 +1,5 @@
 ## 2018-2-9 update
+
 * Implement VK_EXT_external_memory_host extension,  enable the extension by default
 * Enhance on-chip GS support
 * Avoiding redundant lookups of Pal::ICmdBuffer* in GraphicsPipeline::BindToCmdBuffer()
@@ -25,6 +26,7 @@
 * Upgrade LLVM to new code base
 
 ## 2018-1-22 update
+
 * Implement VK_AMD_buffer_marker extension
 * Implement VK_EXT_debug_report extension
 * Pass layout to InitImmutableDescriptors(), removes 80% of the time in DescriptorSet::Reassign()
