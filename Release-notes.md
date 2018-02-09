@@ -1,8 +1,8 @@
 ## 2018-2-9 update
 * Implement VK_EXT_external_memory_host extension,  enable the extension by default
 * Enhance on-chip GS support
-* Avoiding redundant lookups of Pal::ICmdBuffer* in GraphicsPipeline::BindToCmdBuffer().
-* Save PAL pipeline hash when pipeline is created.
+* Avoiding redundant lookups of Pal::ICmdBuffer* in GraphicsPipeline::BindToCmdBuffer()
+* Save PAL pipeline hash when pipeline is created
 * Device group: trim the number of structs returned from EnumeratePhysicalDeviceGroups
 * Cleanup and remove redundant code for ImageToBuffer and ImageToImage copies as the two step copies are detected and handled in PAL for SDMA queues
 * Remove deprecated metadata PsRunsAtSampleRate
@@ -14,7 +14,7 @@
 * Implement optimal sharing 
 * Expose texture 3D PRTs for queryable tile shapes for GFX 7/8
 * Update GetMaxGpuMemoryAlignment to account for metadata alignment
-* Reduce the number of small surfaces that need CMASK or DCC.
+* Reduce the number of small surfaces that need CMASK or DCC
 * Improve efficiency of MsaaState::SetCentroidPriorities()
 * Unbinds vertex buffers when binding a new pipeline
 * Fix issue when running with mode setting driver
