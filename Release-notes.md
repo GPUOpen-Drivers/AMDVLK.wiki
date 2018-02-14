@@ -1,3 +1,17 @@
+## 2018-2-14 update
+* Enhance GFX9 support
+* Texture filtering quality changes 
+* Sample mask input to fs shouldn't force per-sample execution
+* Fix LLVM error when using both OpImageSampleDref* and OpImageSample* on the same image
+* CPU optimization for Dota2: reduces the time spent in CmdBuffer::RPSyncPoint() and its callees from 3.1% to 0.4%.
+* [LLPC] Enable fastMathMode for floating point
+* [LLPC] Enable NoSignedZero for FP math to activate omod modifiers
+* Program CHKSUM register with the value obtained from the pipeline binary for SPP.
+* Fix implicit prim shader controls.
+* Fix "all" null device creation to skip undefined devices
+* Adds "virtual" to some destructors in PAL
+* Add new field in struct DynamicComputeShaderInfo to support LDS size update during binding compute pipeline.
+
 ## 2018-2-9 update
 * Implement VK_EXT_external_memory_host extension,  enable the extension by default
 * Enhance on-chip GS support
