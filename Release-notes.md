@@ -9,7 +9,7 @@
 * Program CHKSUM register with the value obtained from the pipeline binary for SPP.
 * Fix implicit prim shader controls.
 * Fix "all" null device creation to skip undefined devices
-* Adds "virtual" to some destructors in PAL
+* Add "virtual" to some destructors in PAL
 * Add new field in struct DynamicComputeShaderInfo to support LDS size update during binding compute pipeline.
 
 ## 2018-2-9 update
