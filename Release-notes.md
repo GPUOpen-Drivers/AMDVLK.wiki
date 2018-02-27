@@ -1,3 +1,19 @@
+## 2018-2-27 update
+* Complete Geometry shader and tessellation support for gfx9 
+* Clear v1.0 CTS failures for  Radeon™ RX Vega Series   
+* Generate extension related source files during driver building time
+* Enable VK_EXT_depth_range_unrestricted extension
+* Fix vrcompositor startup crash issue
+* Fix random failure in AMD_buffer_marker tests 
+* Reduce time to clear AllGpuRenderState structure by removing Pal::DynamicGraphicsShaderInfos graphicsShaderInfo  and Pal::DynamicComputeShaderInfo computeShaderInfo  and making them local variables
+* [LLPC] use PassManagerBuilder instead of a forked and modified copy of opt
+* Vulkan queue marker to trigger RGP capture (Frame terminator)
+* Re-order the PreciseAnisoMode enum for clarity; Change the PreciseAnisoMode value based on the public Radeon Settings Texture filter quality (TFQ) setting
+* Fix vulkan CTS failures of dEQP-VK.api.external.memory.opaque_fd.dedicated with VM-always-valid enabled.
+* Fix a multi-thread segfault issue
+* Fix some Coverity warnings
+* Improve CPU performance by removing read modify writes in CreateUntypedBufferViewSrds
+
 ## 2018-2-14 update
 * Enhance GFX9 support
 * Texture filtering quality changes 
