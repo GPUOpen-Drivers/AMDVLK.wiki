@@ -1,3 +1,16 @@
+## 2018-3-7 update
+* Enable Vulkan 1.1 support
+* Enable VK_AMD_shader_core_properties extension
+* Enable VmAlwaysValid feature for kernel 4.16 and above
+* Force per-sample shading if the shader is using per-sample features
+* [LLPC] added addr space translation pass
+* Handle OOM errors during command buffer recording
+* Fix the problem that driver unbinds vertex buffers when binding a new pipeline
+* Fix gpuProfiler crash when starting capture from first frame)
+* [gfx6] Update DB with correct address for PERFCOUNTERx_SELECT1 register,  fixing GPU hang on issuing spm traces with more than 2 events for DB
+* Fix a CmdClearDepthStencil bug and adds validation to avoid 3D depth/stencil images
+* Expose perSampleShading PS parameter in PipelineInfo
+
 ## 2018-2-27 update
 * Complete Geometry shader and tessellation support for gfx9 
 * Clear v1.0 CTS failures for  Radeon™ RX Vega Series   
