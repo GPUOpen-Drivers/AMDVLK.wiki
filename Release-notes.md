@@ -1,3 +1,37 @@
+## 2018-3-16 update
+* Add Instance- and Device-specific dispatch tables. Comply with spec requirements.
+* Handle unaligned memory to image and image to memory copies on the DMA Queue
+* Use included headers to determine apiVersion instead of manual bumps
+* Complete VK_EXT_sampler_filter_minmax extension, allows more formats and is completely driven by the formats spreadsheet
+* VK_KHR_subgroup support: 
+        -Add missing subgroup builtins in compute shader
+        - Move the implementation of gl_SubGroupSize from patch phase to .ll library
+        - Support for the shufflexor, shuffleup, shuffledown function
+* VK_KHR_multiview support: 
+       - LoadOp Clears implementation
+       - Rewrite the function ConfigBuilder::BuildUserDataConfig to support merged shader.
+       - Adjust the position of SGPR to emulate ViewIndex.
+       - Set the user data configuration of ViewId even if the stage is not the last vertex processing stage.
+* Implement interaction between VK_KHR_multiview and VK_KHR_device_group by adding support for VK_PIPELINE_CREATE_VIEW_INDEX_FROM_DEVICE_INDEX_BIT.
+* Change implementation of KHR_descriptor_update_template to move work from vkUpdateDescriptorSetWithTemplateKHR to vkCreateDescriptorUpdateTemplateKHR
+* Batch large numbers of copy/clear/etc. image regions to avoid OOM errors
+* Rearranged the loop in DescriptorSet::InitImmutableDescriptors() to avoid looking up the the descriptor sizes in the device unless necessary. Cuts time in DescriptorSet::Reassign() in half.
+* Remove DescriptorSetHeap::m_pHandles. We can compute the handle with a little arithmetic instead of a memory lookup. Cuts the time in AllocDescriptorSets() in half.
+* [LLPC]Implement sparse texture residency
+* [LLPC]Fix Crash when parsing Hull Shader  
+* [LLPC]Fix problems with address space mapping
+* [LLPC]Restored correct addr space for gs-vs ring buffer descriptor load
+* Fix  an assert when running DOOM in Wine
+
+* Don't treat MSAA image as pure shader resolve/read src if CB fixed function resolve method is preferred
+* Implement the changes needed to change the fast clear code from the 3 special values ((0,0,0,1) , (1,1,1,1) and (1,1,1,0)) to ClearColorReg when we mix signed and unsigned formats views for a resource
+* Don't write IA_MULTI_VGT_PARAM and VGT_LS_HS_CONFIG in ValidateDrawTimeHwState
+* Remove unnecessary calls to SetContextRollDetected() during GFX9 command buffer generation
+* Remove the software-based dynamic primgroup optimization on GFX9
+* Fix GpuProfiler ThreadTrace shader hashes. 64-bit to 128-bit
+* Optimize path with depth clamp disabled. Set DISABLE_VIEWPORT_CLAMP only if depth clamp is disabled in pipeline and depth is exported in fragment shader
+* Trace SQTT Causes Driver AV if sqtt.gpuMemoryLimit is Too Small
+
 ## 2018-3-7 update
 * Enable Vulkan 1.1 support
 * Enable VK_AMD_shader_core_properties extension
