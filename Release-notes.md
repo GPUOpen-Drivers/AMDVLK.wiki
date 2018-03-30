@@ -1,3 +1,39 @@
+## 2018-3-29 update
+* Enable Wayland extension
+* Enable AMD_texture_gather_bias_lod extension
+* Implementation for below AMD extensions:
+     - AMD_shader_fragment_mask
+    - AMD_gcn_shader
+     - AMD_shader_trinary_minmax
+     - AMD_shader_explicit_vertex_parameter
+     - AMD_shader_ballot
+* Enable subgroupQuadSwapHorizontal, subgroupQuadSwapVertical, subgroupQuadSwapDiagonal, subgroupQuadBroadcast(uint/int, uint)
+* Fix issues when grouping all identical devices into single device group and enable support to group the devices if they have matching Pal::DeviceProperties::deviceIds,  pass CTS device group testing 
+* Hide VK_AMD_negative_viewport_height in Vulkan 1.1: using the extension is no longer legal, because 1.1 core includes VK_KHR_maintenance1
+* [LLPC] make spir-v bool-in-mem i8 rather than i1
+* Enable shader prefetcher for Serious Sam Fusion and Dota2, about 2.5% performance gain
+* Remove redundant divide in BindVertexBuffers() (PAL does the  same divide). Remove extra bookeeping needed for the redundant divide
+* Fix some issues in the RGP command buffer tag based capture code  
+* Move Pipeline & User-Data Binding to Draw-Time, observed some nice gains in several applications, and other apps were neutral in terms of performance loss/gain
+* Fix an order of initialization issue related to public settings
+* VK_KHR_image_format_list for swapchains:  add the necessary PAL support for deciding image compression policy for presentable images based on a list of possible view formats
+* Report to clients that GFX OFF may reset the GFX timestamp to 0 after an idle period
+* Fix some issues in command buffer dumping
+* Implement COND_EXEC style predication for CP DMA path in CmdCopyMemory on compute command buffers
+* Change CreateTypedBufferViewSrds() and CreateUntypedBufferViewSrds() to remove the requirement that the range is a multiple of the stride
+* Make Pal Linux VA manager support multi-device cases
+* Fix dEQP-VK.api.object_management.multithreaded_per_thread_resources.instance random crash
+* Fix validation bug with computing PBB bin sizes
+* Don't allow LayoutCopySrc on images of a format that doesn't support buffers
+* Add call to DevDriver ShowOverlay() function to determine if the developer driver overlay should be displayed.
+* Handle unaligned memory to image and image to memory copies on the DMA Queue
+* Convert some PAL inline utility functions into constexpr functions and fix some const-correctness issues.
+* Resolve potential HW bug with SDMA copy overlap syncs on GFX9
+* Temporarily disable the SDMA copy overlap sync feature on GFX9 for a suspected HW ucode bug with SDMA's ability to detect certain hazards which results in race conditions in SDMA stress tests.
+* Fix bug in PA_SC_MODE_CNTL_1 validation
+* Improve hotspots related to Color-Target & Depth/Stencil views, some improvements in CPU performance when creating color-target and depth-stencil view objects in PAL
+* Make GFX9's BuildSetSeqContextRegs() and BuildSetSeqConfigRegs() avoid reading from the command buffer similar to what is done for GFX6. Cleans up big spikes if Vulkan uses write combined command buffers (they were small bumps when using cacheable command buffers)
+
 ## 2018-3-16 update
 * Add Instance- and Device-specific dispatch tables. Comply with spec requirements
 * Handle unaligned memory to image and image to memory copies on the DMA Queue
