@@ -1,9 +1,34 @@
+## 2018-4-3 update
+* Enable below extensions:
+     - AMD_shader_explicit_vertex_parameter
+     - AMD_shader_trinary_minmax
+     - AMD_mixed_attachment_samples
+     - AMD_shader_fragment_mask
+     - EXT_queue_family_foreign
+* Enable AMD_gpu_shader_int16 for gfx9
+* Enable shaderInt64 
+* Disable extension  AMD_gpu_shader_half_float since the interpolation in FS is not implemented.  
+* Add arithmetic operations of AMD_shader_ballot
+* Implement subgroup arithmetic reduce int ops
+* Remove KHR suffixes for promoted extensions: replace some of the KHXs with KHRs, the rest should go away whenever device group KHXs are removed
+* Remove Vulkan  1.0 headers because 1.1's are backward compatible, 1.0 driver functionality can still be built with USE_NEXT_SDK=0  
+* Fix an issue that incorrect buffer causes compute shader loop infinitely  
+* Disable FmaskBasedMsaaRead for Dota2, which can bring ~1% performance gain for Dota2 4K + best-looking on Fiji:
+* Add FMASK shadow table support to LLVM/LLPC
+* Fix the issue that Wolfenstein 2 fails to compile compute shader
+* Fix dEQP-VK.api.image_clearing.core.clear_color_image.3d.* CTS tests failure
+* Clarifies an existing 3D color target interface requirement and fixes a bug which can cause DCC corruption.
+* Fix an issue related to fast clear eliminate
+* Do late expand for HTILE if it used fixfuction resolve
+* Fix Dawn of War III-vulkan corruption issue on Radeon&trade; RX Vega in LLVM
+* Eliminate stalls between command buffers, Phase #1
+
 ## 2018-3-29 update
 * Enable Wayland extension
 * Enable AMD_texture_gather_bias_lod extension
 * Implementation for below AMD extensions:
      - AMD_shader_fragment_mask
-    - AMD_gcn_shader
+     - AMD_gcn_shader
      - AMD_shader_trinary_minmax
      - AMD_shader_explicit_vertex_parameter
      - AMD_shader_ballot
