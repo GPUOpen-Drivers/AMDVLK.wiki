@@ -20,7 +20,7 @@
 * Clarifies an existing 3D color target interface requirement and fixes a bug which can cause DCC corruption.
 * Fix an issue related to fast clear eliminate
 * Do late expand for HTILE if it used fixfuction resolve
-* Fix Dawn of War III-vulkan corruption issue on Radeon&trade; RX Vega in LLVM
+* Fix a LLVM issue (zext of f16 to i32) for Dawn of War III-vulkan corruption on Radeon&trade; RX Vega
 * Eliminate stalls between command buffers, Phase #1
 
 ## 2018-3-29 update
