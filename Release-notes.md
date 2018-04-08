@@ -64,6 +64,7 @@
 * Handle unaligned memory to image and image to memory copies on the DMA Queue
 * Use included headers to determine apiVersion instead of manual bumps
 * Complete VK_EXT_sampler_filter_minmax extension, allows more formats and is completely driven by the formats spreadsheet
+* Enable VK_EXT_shader_subgroup_vote and VK_EXT_shader_subgroup_ballot support
 * VK_KHR_subgroup support: 
         - Add missing subgroup builtins in compute shader
         - Move the implementation of gl_SubGroupSize from patch phase to .ll library
