@@ -3,13 +3,13 @@
 * [LLPC] Enable RetBlock in GS to make sure only one return is used in GS
 * Refine Pipeline dump
     - Simplify pipeline panel options
-    - Update variable name in llpcAbiMetadata.h to match palPipelineAbi original name.
-    - Remove metadata name in RegNameMap, instead, Util::Abi::PipelineMetadataNameStrings is used.
+    - Update variable name in llpcAbiMetadata.h to match palPipelineAbi original name
+    - Remove metadata name in RegNameMap, instead, Util::Abi::PipelineMetadataNameStrings is used
     - Fix a bug in PipelineCompiler::ApplyBilConvertOptions, the return value of GetRuntimeSettings must be a reference
 * AMD_shader_ballot:  
-    - Rename glslSpecialOpEmuF16 to glslSpecialOpEmuD16.
-    - Add stubs of subgroup arithmetic operations for i64 and f16.
-    - use tbuffer_load_d16 to do vertex fetching.
+    - Rename glslSpecialOpEmuF16 to glslSpecialOpEmuD16
+    - Add stubs of subgroup arithmetic operations for i64 and f16
+    - use tbuffer_load_d16 to do vertex fetching
 * Implement a consistent dispatch table mechanism across the driver
     - Now we have separate global, per-instance, and per-device dispatch tables
     - We can override individual entry points in each dispatch table to enable optimizations based on app profile or any other criteria 
