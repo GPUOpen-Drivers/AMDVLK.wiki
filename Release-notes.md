@@ -18,7 +18,7 @@
     - Also fixed a bunch of unrelated bugs and missing implementation on the way, as the new code revealed those
 * Update Pipeline Dump service to inherit from IService instead of URIService (which is deprecated and being removed).
 * Changes ValidateDraw to reserve its own space rather than including it with the rest of the draw related packets. This avoids running out of reserved space in TimeSpy
-* Move MetroHash and jemalloc to src/util/imported from src/core/imported
+* Move MetroHash and jemalloc to pal/src/util/imported from pal/src/core/imported
 
 ## 2018-4-3 update
 * Enable below extensions:
