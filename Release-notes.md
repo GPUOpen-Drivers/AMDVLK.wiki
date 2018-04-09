@@ -1,3 +1,25 @@
+## 2018-4-9 update
+* Add int16 support to AMD_shader_ballot and AMD_trinary_minmax extension
+* [LLPC] Enable RetBlock in GS to make sure only one return is used in GS
+* Refine Pipeline dump
+    - Simplify pipeline panel options
+    - Update variable name in llpcAbiMetadata.h to match palPipelineAbi original name.
+    - Remove metadata name in RegNameMap, instead, Util::Abi::PipelineMetadataNameStrings is used.
+    - Fix a bug in PipelineCompiler::ApplyBilConvertOptions, the return value of GetRuntimeSettings must be a reference
+* AMD_shader_ballot:  
+    - Rename glslSpecialOpEmuF16 to glslSpecialOpEmuD16.
+    - Add stubs of subgroup arithmetic operations for i64 and f16.
+    - use tbuffer_load_d16 to do vertex fetching.
+* Implement a consistent dispatch table mechanism across the driver
+    - Now we have separate global, per-instance, and per-device dispatch tables
+    - We can override individual entry points in each dispatch table to enable optimizations based on app profile or any other criteria 
+    - Entry points now can have complex requirement criteria and we now clearly distinguish between instance and device level functions
+    - SQTT layer handling is still a bit clumsy because it operates more like a device-only layer, but at least it's injection code is less intrusive now
+    - Also fixed a bunch of unrelated bugs and missing implementation on the way, as the new code revealed those
+* Update Pipeline Dump service to inherit from IService instead of URIService (which is deprecated and being removed).
+* Changes ValidateDraw to reserve its own space rather than including it with the rest of the draw related packets. This avoids running out of reserved space in TimeSpy
+* Move MetroHash and jemalloc to src/util/imported from src/core/imported
+
 ## 2018-4-3 update
 * Enable below extensions:
      - AMD_shader_explicit_vertex_parameter
