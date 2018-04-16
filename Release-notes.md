@@ -1,3 +1,20 @@
+## 2018-4-16 update
+* Reduce unnecessary malloc/free calls
+* [LLPC] Change the undef value to 0 or 0.0 for those unsupported functions. This is because undef value will block constant folding in LLVM and the nested constant expression after lower will be time-consuming when backend does analysis
+* [LLPC] Support int64 atomic operations
+* Tweaks the way tha handles load op clears in renderpasses to fix too many barriers in render pass clear
+* Add error handling where AddMemReference() is used; Add vk::Memory::CreateGpuMemory() and vk::Memory::CreateGpuPinnedMemory()
+* Fix assertion when running DOOM 2016 in Wine 
+* Set "vm" flag for all fragment outputs
+* Add FMASK shadow table support to the Vulkan Driver which changes descriptors are stored in memory. This allows writing the FMASK descriptors in the same corresponding upper 32 bits of the STA descriptors VA address
+* Fix missing cmd scratch memory heap in gpasession.  Prevents a divide by zero exception when initializing driver for RGP traces
+* Explicitly acquire and release ownership of the queue context in PAL's preamble and postamble command streams
+* PAL no longer try to chain from the last command buffer to the postamble command streams.* 
+* Fix interfaceLogger access violation. DataAllocNames array does not match CmdAllocType enum.
+* VK_AMD_gpu_shader_int16 + VK_AMD_shader_trinary_minmax + GFX9: Graphics pipeline fails to create if functionality dependent on the two exts is used
+* Rewrite VamMgrSingleton to avoid static members
+* Clean-Up of User Data Table Management Code
+
 ## 2018-4-9 update
 * Add int16 support to AMD_shader_ballot and AMD_trinary_minmax extension
 * [LLPC] Enable RetBlock in GS to make sure only one return is used in GS
