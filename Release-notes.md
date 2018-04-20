@@ -17,7 +17,7 @@
 * Add logic to memtracker to detect when someone corrupts the allocation list by scribbling into the heap
 * Remove CE/DE counter syncs from the postamble command streams on gfxip8+
 * Fix the issue that vkAcquireNextImageKHR returning VK_TIMEOUT w/o waiting the timeout duration
-* Update LLVM to be based on trunck 328191
+* Update LLVM to be based on trunck 328191. The new LLVM code introduced a rendering corruption issue with game MadMax, will be fixed in next update 
 
 
 ## 2018-4-16 update
