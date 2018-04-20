@@ -1,3 +1,25 @@
+## 2018-4-20 update
+* Enable extension VK_AMD_shader_image_load_store_lod
+* Enable extension VK_AMD_gcn_shader
+* Implement subgroup arithmetic operations
+* [LLPC] Add missing pipeline member in pipeline dump
+* Optimize subgroup function name generating process, generate functions based on the subgroup arithmetic group op
+* Enable SyncobjFence and choose which fence type to use during runtime  
+* Implement SYNC_FD handle type for External Fence and Semaphore
+* Remove releasing stack allocator in CmdBuffer::End()
+* Set UseRingBufferForCeRamDumps default back to true
+* No need to allocate memory for Sampler descriptors for all Gpus in the device group.
+* Fix verification error using R32ui image format
+* Fix pipeline compilation failure when running ManiaPlanet on Wine
+* Fix and optimize the use of some of the barrier flags which were noted to be handled incorrectly or inconsistently
+* Expand reporting of CmdBindTargets in the logger
+* Enable support for IL_OP_LOAD_DWORD_AT_ADDR in ILP
+* Add logic to memtracker to detect when someone corrupts the allocation list by scribbling into the heap
+* Remove CE/DE counter syncs from the postamble command streams on gfxip8+
+* Fix the issue that vkAcquireNextImageKHR returning VK_TIMEOUT w/o waiting the timeout duration
+* Update LLVM to be based on trunck 328191
+
+
 ## 2018-4-16 update
 * Reduce unnecessary malloc/free calls
 * [LLPC] Change the undef value to 0 or 0.0 for those unsupported functions. This is because undef value will block constant folding in LLVM and the nested constant expression after lower will be time-consuming when backend does analysis
