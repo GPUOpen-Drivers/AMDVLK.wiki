@@ -1,3 +1,29 @@
+## 2018-4-28 update
+* Enable AMD_shader_ballot and AMD_gpu_shader_half_float extension
+* Expose the subgroup shuffle capabilities, implement  arithmetic 16bit and 64bit operation 
+* Enable app_shader_optimizer in LLPC path
+* Barrier optimization
+* Workaroud TombRaider third benchmark hang issue
+* Fix allocation granularity issue
+* Add max mask enum for ImageLayoutUsageFlags and CacheCoherencyUsageFlags
+* Fix issues in FragColorExport::ComputeExportFormat()
+* Remove 32-bit CTS workaround
+* Set unboundDescriptorDebugSrdCount PAL setting to 0 to avoid CTS issues with using multiple devices through testing
+* Fix the issue that driver reports currentExtent of (N, 0) on zero sized width/height surface;  According to Vulkan spec 1.1.70.1, currentExtent of a valid window surface(Win32/Xlib/Xcb) must have both * width and height greater than 0, or both of them 0
+* Fix LLPC assert on image type
+* Use runtime cache mode to get contextCache and reduce the time of running CTS tests
+* Command buffer dumping fixes,  provide the correct engine ID for SDMA command buffers
+* Set DropIfSameContext for the CE preamble stream.
+* Add max mask enum for ImageLayoutUsageFlags and CacheCoherencyUsageFlags
+* Fix assert and build error for PAL null device
+* Fix app crash when reading amdPalSettings.cfg
+* Fix source image descriptors for graphics depth/stencil copies.
+* Fix dEQP-VK.api.external.semaphore.opaque_fd.import_twice_temporary CTS test hang on Vega
+* Partially revert earlier change for clean-up of user data table management code. Most of the original change is not reverted, just the portion which moves some common structures from each HWL to the independent layer for universal command buffers. The compute command buffer changes were left as-is.
+* Moves the DescribeDraw calls after validateDraw in all CmdDraw calls
+* Implement PAL support needed for KHR_Display extension
+* Update LLVM to trunck @329887, fixing the MadMax corruption issue introduced in last update
+
 ## 2018-4-20 update
 * Enable extension VK_AMD_shader_image_load_store_lod
 * Enable extension VK_AMD_gcn_shader
