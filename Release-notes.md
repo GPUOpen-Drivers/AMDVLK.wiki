@@ -1,3 +1,17 @@
+## 2018-5-9 update
+* Update Vulkan headers to 1.1.73
+* Implement VK_EXT_descriptor_indexing (not enabled )
+* [LLPC]Begin to add support  (ImageRead and ImageFetch) for dimension aware image intrinsics which is newly added in LLVM backend and will replace old hardware oriented image intrinsics
+* [LLPC]Use wqm intrinsic for ds_swizzle derivatives
+* [LLPC]Update SPIR-V header
+* Fix bugs in fetch RGB10A2
+* Barrier optimization: move the responsibility of handling image layouts to the barrier policy classes
+* Set PARTIAL_VS_WAVE_ON to 1 for off-chip GS to work-around an issue of system hang
+* Remove support for image atomics from formats that should not support it
+* Remove the Per-Device ring buffers for CE RAM dumps
+* Make internal CE RAM dumps cacheline-aligned
+* Fix GPU scratch memory allocation bug
+
 ## 2018-4-28 update
 * Enable AMD_shader_ballot and AMD_gpu_shader_half_float extension
 * Expose the subgroup shuffle capabilities, implement  arithmetic 16bit and 64bit operation 
