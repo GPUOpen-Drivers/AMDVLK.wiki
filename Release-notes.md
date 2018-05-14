@@ -1,3 +1,19 @@
+## 2018-5-18 update
+* Revert api_version in Json file to 1.1.70
+* Enable extension VK_KHR_display
+* [LLPC]Add missing int64 function
+* [LLPC]Support new dimension aware image instrinsics
+   - Add runtime option to support switching between dimension aware image intrinsics and old image intrinsic
+   - Add dimension aware version of fetch fmaskvalue,  
+   - Fix fmask loading failure in VulkanCTS dEQP-VK.amd.shader_fragment_mask group 
+* Expose the subgroup arithmetic capabilities
+* Pipeline stats crash the GPU profiler
+* Only disable DE workload IB when PAL MCBP is off
+* Buffer->image copy op truncates output written to the image if a 2D R32G32B32 linear 48x240 image is used
+* Add new interface CmdDrawOpaque() in PAL
+* Update LLVM to trunk @32988
+* Fix shader_ballot writelane incorrect issue
+
 ## 2018-5-9 update
 * Update Vulkan headers to 1.1.73
 * Implement VK_EXT_descriptor_indexing (not enabled )
