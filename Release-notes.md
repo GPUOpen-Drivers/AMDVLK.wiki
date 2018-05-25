@@ -13,8 +13,8 @@
 * Remove the implicit null sparse bind on queue 0
 * Disable loop unroll for game TombRaider to work-around an issue that lighting is incorrect on main menu and in benchmark
 * [LLPC]Support new dimension aware image instrinsics   
-     -Support general Fmask loading
-     -Fix SubpassDataArray dimension in GL_EXT_multiview
+   - Support general Fmask loading
+   - Fix SubpassDataArray dimension in GL_EXT_multiview
 * Fix assert caused by missing image layout in renderpass logger
 * Add IHashProvider and IHashContext to PAL Util namespace
 * New a flag sampleLocsAlwaysKnown to enable defer MSAA depth expand optimization for GFX6~9
