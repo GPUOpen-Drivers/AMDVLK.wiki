@@ -1,3 +1,27 @@
+## 2018-5-25 update
+* Add fp16 interpolation intrinsics and register settings for AMD_gpu_shader_half_float    
+* Add extension VK_AMD_gpu_shader_half_float_fetch (not enabled)
+* [LLPC]Support dual source blend
+* [LLPC]Enable on-chip GS by default for GFX6-8
+* Check VkPhysicalDeviceFeatures2 on device create
+* Barrier optimization: move decision about whether to apply layout transitions for this barrier in case of ownership transfers to the ImageBarrierPolicy class
+* [LLPC] spir-v reader: fix clang compile error in image code
+* Remove the support for PRT depth/stencil formats. Single-aspect depth and stencil are still supported
+* Report per-aspect sparse image format properties for depth/stencil
+* [LLPC] Fix an issue of MRT color out
+* Simplify sparse texture bind virtual offset calculation
+* Remove the implicit null sparse bind on queue 0
+* Disable loop unroll for game TombRaider to work-around an issue that lighting is incorrect on main menu and in benchmark
+* [LLPC]Support new dimension aware image instrinsics   
+     -Support general Fmask loading
+     -Fix SubpassDataArray dimension in GL_EXT_multiview
+* Fix assert caused by missing image layout in renderpass logger
+* Add IHashProvider and IHashContext to PAL Util namespace
+* New a flag sampleLocsAlwaysKnown to enable defer MSAA depth expand optimization for GFX6~9
+* Null initialize the fmask srd if in CreateFmaskViewSrdsInternal() there is no fmask for the image
+* Fix the issue that VK_KHR_maintenance1 + sDMA queue: 2D Array image -> 3d image copy ops (and vice versa) does not work
+* Fix copies of BCn mip-levels where the HW determines the incorrect size of the mip level
+
 ## 2018-5-18 update
 * Revert api_version in Json file to 1.1.70
 * Enable extension VK_KHR_display
@@ -11,7 +35,7 @@
 * Only disable DE workload IB when PAL MCBP is off
 * Buffer->image copy op truncates output written to the image if a 2D R32G32B32 linear 48x240 image is used
 * Add new interface CmdDrawOpaque() in PAL
-* Update LLVM to trunk @32988
+* Update LLVM to trunk @329887
 * Fix shader_ballot writelane incorrect issue
 
 ## 2018-5-9 update
