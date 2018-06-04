@@ -1,3 +1,17 @@
+## 2018-6-1 update
+* [LLPC] Add image operation lz optimization
+* [LLPC] Add an option to dump llvm module's CFG
+* Add timestamp hash to VkPipielineCache ID to make it more unique
+* Add more implementation for sparse texture support
+* Support new dimension aware image intrinsic: sample group and gather group
+* Add recommended heap in Pal::DeviceProperties to client for each engine for best performance
+* Add Util::ArrayLen, a constexpr function to get the length of an array at compile time. This is meant to be used in place of "sizeof(foo) / sizeof(foo[0])"
+* Remove asserts that fire on images that aren't render targets
+* WriteEventCmd should translate HwPipePostIndexFetch to WRITE_DATA on ME engine
+* Add implmentations for ComputeResults for StreamoutStats queries
+* Update LLVM to trunk @332170
+* Fix a shader ballot issue in llvm backend which causes Wolfenstein 2 hang on Wine
+
 ## 2018-5-25 update
 * Add fp16 interpolation intrinsics and register settings for AMD_gpu_shader_half_float    
 * Add extension VK_AMD_gpu_shader_half_float_fetch (not enabled)
@@ -21,6 +35,7 @@
 * Null initialize the fmask srd if in CreateFmaskViewSrdsInternal() there is no fmask for the image
 * Fix the issue that VK_KHR_maintenance1 + sDMA queue: 2D Array image -> 3d image copy ops (and vice versa) does not work
 * Fix copies of BCn mip-levels where the HW determines the incorrect size of the mip level
+
 
 ## 2018-5-18 update
 * Revert api_version in Json file to 1.1.70
