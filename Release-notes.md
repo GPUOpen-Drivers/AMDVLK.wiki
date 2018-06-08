@@ -1,3 +1,22 @@
+## 2018-6-8 update
+* Add Barrier optimization to avoid unnecessary cache flushes/invalidations in case of ownership transfer barriers
+* [LLPC]Default enable new LLVM dimension aware image intrinsics
+* [LLPC] Add an option to set loop unroll count
+* Add MGPU support for VkDeviceGroupBindSparseInfo. Sparse binding with resourceDeviceIndex != memoryDeviceIndex still doesn't work correctly. The root cause wasn't found yet
+* Add back-end support for sparse texture
+* Fix an issue for sparse texture support that gather component is not correctly passed to dmask
+* Fix dEQP-VK.pipeline.push_constant.graphics_pipeline.overlap_4_shaders_vert_tess_frag failure on Vega10
+* Fix an issue that clSVMAlloc is failing to create allocations greater than 2GB
+* Update pm4 packet headers
+* Fix a typo that was causing an explosion of stack space.
+* Force fMask swizzle mode to be 4kB on GFX9 platforms in order to take advantage of optimized copy path.
+* Fix Gfx6 failure on VK_KHR_maintenance1_copy_image_2D_array_to_3D_transfer_R32G32B32A32_*
+* Remove the usage of AMDGPU_CS_MAX_IBS_PER_SUBMIT because it's deprecated in libdrm after version 2.4.92
+* Remove explict fence reset check in Queue::SubmitInternal
+* [PAL]Add IndirectAllocator utility class
+* Print ClientMem pointer in the leaked list, which helps debugging memory leak
+
+
 ## 2018-6-1 update
 * [LLPC] Add image operation lz optimization
 * [LLPC] Add an option to dump llvm module's CFG
