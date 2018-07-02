@@ -1,3 +1,53 @@
+## 2018-7-2 update
+* Separate LLPC to [https://github.com/GPUOpen-Drivers/llpc](https://github.com/GPUOpen-Drivers/llpc)
+* Enable EXT_vertex_attribute_divisor extension
+* Enable EXT_descriptor_indexing extension (limited to dynamic indexing)
+* Enable VK_KHR_draw_indirect_count  extension
+* Update Vulkan headers to v1.1.77
+* Clean up PRT CTS test failures
+* Release [shaderdb](https://github.com/GPUOpen-Drivers/xgl/tree/master/test/shadertest) tests
+* Release [spvgen](https://github.com/GPUOpen-Drivers/spvgen)
+
+[XGL]
+* Increase reported mip tail size to match Addrlib alignment requirements (3D PRT)
+* Zero-initialize data in Semaphore
+* Refactor the device group resource binding logic
+* Add device group for semaphore
+* Idle time in between submits during RGP capture
+* Remove the copy in GetSparseImageFormatProperties2
+* Change barrier policy to handle 3 aspects - in case of YUV images
+* Add FS2 support and some colorspace and transfer function tweaks
+* Barrier optimization: add per-queue family policies to limit the scope of buffer and image memory barriers to those applicable to the specified queue family.
+* Remove DescriptorSet::m_pPool sine it is only used in Destroy() and Destroy() is never called
+* Fix an issue that vkCmdPipelineBarrier calls which only define execution dependencies are ignored
+* Make sure DescriptorSet::dynamicDescriptorData is 64 bit aligned.
+* Skip the subpass self-dependencies
+* Pass fmaskBasedMsaaReadEnabled and robustBufferAccess  as template parameters to avoid using space in each descriptor set.       
+* Ordered Approach to App Detection
+
+[PAL]
+* Fix pEngineInfo->sizeAlignInDwords evaluation
+* Disable degamma for sRGB source images when executing vkCmdColorSpaceBlitImageAMD    
+* Add Util::Event::Wait and remove the unused Util::WaitForEvents
+ * vk_Interop support: waite on a master fence whose OPAQUE_FD payload has been reset by waiting on a "user" fence succeeds as if it were still signaled
+* Use virtual page size instead of buffer size to map/unmap External Physical buffer. For External Physical memory, free marker before freeing its surface
+* Add a script timingReport.py which could be used to analyze GPU profiling result to identify top pipelines
+* FastClearEliminate optimization for performance
+* Fix F1 2017 Corruption observed while running benchmark
+* Add SyncobjFence created with FENCE_CREATE_SIGNALED_BIT
+* Add a workaround for the issue that amdgpu doesn’t synchronize PTE updates
+
+[LLPC]
+* Use option -enable-dim-aware-image-intrinsic to control whether or not to use new dimension aware image intrinsic path
+* Support dump full data in SpecializationInfo when data size isn't aligned dword
+* Fix below issues
+　  - SV_PrimitiveID gets requested even though never used (due to specialization constant)
+　  - Texture SRD is loaded with two flat_load_dwordx4 which slows down the GPU performance.
+　  - Some sampling testing failures
+　  - GCNShader cubeFaceIndexAMD_const testing failure  
+　  - ShaderImageLoadStoreLod imageStoreLodAMD_Cube testing failure  
+* Sync LLPC translate component with  upstream SPIRV-LLVM
+
 ## 2018-6-8 update
 * Add Barrier optimization to avoid unnecessary cache flushes/invalidations in case of ownership transfer barriers
 * [LLPC]Default enable new LLVM dimension aware image intrinsics
