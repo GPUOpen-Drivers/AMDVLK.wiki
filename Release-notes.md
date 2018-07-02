@@ -41,11 +41,11 @@
 * Use option -enable-dim-aware-image-intrinsic to control whether or not to use new dimension aware image intrinsic path
 * Support dump full data in SpecializationInfo when data size isn't aligned dword
 * Fix below issues
-　  - SV_PrimitiveID gets requested even though never used (due to specialization constant)
-　  - Texture SRD is loaded with two flat_load_dwordx4 which slows down the GPU performance.
-　  - Some sampling testing failures
-　  - GCNShader cubeFaceIndexAMD_const testing failure  
-　  - ShaderImageLoadStoreLod imageStoreLodAMD_Cube testing failure  
+  - SV_PrimitiveID gets requested even though never used (due to specialization constant)
+  - Texture SRD is loaded with two flat_load_dwordx4 which slows down the GPU performance
+  - Some sampling testing failures
+  - GCNShader cubeFaceIndexAMD_const testing failure  
+  - ShaderImageLoadStoreLod imageStoreLodAMD_Cube testing failure  
 * Sync LLPC translate component with  upstream SPIRV-LLVM
 
 ## 2018-6-8 update
