@@ -3,7 +3,7 @@
 * Enable EXT_vertex_attribute_divisor extension
 * Enable EXT_descriptor_indexing extension (limited to dynamic indexing)
 * Enable VK_KHR_draw_indirect_count  extension
-* Update Vulkan headers to v1.1.77
+* Update Vulkan headers to v1.1.76
 * Clean up PRT CTS test failures
 * Release [shaderdb](https://github.com/GPUOpen-Drivers/xgl/tree/master/test/shadertest) tests
 * Release [spvgen](https://github.com/GPUOpen-Drivers/spvgen)
