@@ -1,3 +1,25 @@
+## 2018-7-12 update
+* Enable VK_EXT_direct_mode_display extension    
+* Implement VK_EXT_acquire_xlib_display extension   
+* Enable variable pointer of storage buffer
+* Update Vukan headers to 1.1.77.0
+* Fix DXVK flickering garbage issue
+* Fix some 64-bit case failures in dEQP-VK.spirv_assembly.type.*
+* Fix clang compile error in image code
+* Fix some Renderpass attachment_write_mask test failures
+* Expose the feature of gathering different global perf counter per block instance through gpu profiler
+* Fix the command buffer IDs in the Gpu Profiler and Cmd Buffer Logger layers.
+* Fix issue that clSVMAlloc is failing to create allocations greater than 2GB on Vega10
+* [LLPC] Add integer gather patch for i32 resource format
+* [LLPC] Extract 6 low bits from 1D offset since we translate 1D texture to 2D on gfx9
+* [LLPC] Sync LLPC translator source code with upstream
+* [PAL] Add image usage flag to make 3d arrays work when accessed as 2d
+* [PAL] Add a counting suffix to the end of every layer's per-platform logging directory to prevent collisions when PAL is recreated in less than a second.
+* [PAL] Move WAIT_CE_COUNTER To Immediately Before Draw
+* [PAL] Disable Write Confirm for CPDMA Shader Prefetch
+* [LLVM] f16 interpolation with rtz mode
+* [LLVM] Fix assertion error in register allocation
+ 
 ## 2018-7-2 update
 * Separate LLPC to [https://github.com/GPUOpen-Drivers/llpc](https://github.com/GPUOpen-Drivers/llpc)
 * Enable EXT_vertex_attribute_divisor extension
