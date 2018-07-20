@@ -1,3 +1,34 @@
+## 2018-7-20 update
+* Enable general variable pointer support
+* Enable VK_KHR_create_renderpass2 extension
+* Enable VK_KHR_get_display_properties2 extension
+* Refine code and fix issue for PRT support, add a runtime setting (OptEnablePrt) to enable PRT feature
+* Add support for non-MSAA programmable sample locations
+* Add support for non-0 defaultIndex for memory object allocated in device group
+* Use thin tiles for non-standard 3D PRT 64-bit format images
+* Don't use LayoutShaderFmaskBasedRead for depth/stencil images
+* Add option to control zero-initialization of IL registers
+* Dota2: Enable ReZ for several G-Buffer shaders on Ellesmere 
+* Report VK_ERROR_OUT_OF_DEVICE_MEMORY once heap size is exceeded. Currently the feature is hidden behind the MemoryEnableExternalLocalTracking panel setting
+* Fix build and link error with clang
+* Fix build error when comparing int32 with uint32
+* Fix device groups enumeration: use GetMultiGpuCompatibility() to check for mGPU support
+* Fix memory error handling
+* Fix soft hang in EQP-VK.wsi.wayland.swapchain.render.basic
+* Fix GL_AMD_gpu_shader_int16 + GL_AMD_shader_ballot interaction issue: various GLSL functions return invalid output
+* Fix PushConstants issue in LLPC
+* [LLPC]Enable new dimension aware image intrinsic by default
+* [LLPC]Add i32 format integer gather patch to dimension aware intrinsic path
+* [LLPC]Refine ELF dump related code
+* [PAL]Correct logic for CreatePlatformKey() argument validation
+* [PAL]Fix initialization of indirect user data table pointer
+* [PAL]Fix MGPU support issue
+* [PAL]Adjust code to fit new Wayland window system interface definition 
+* [PAL]Disable the workaround for delayed reserve of PRT VA Range starting from version 2.27 of amdgpu kernel module or version 4.18 of Linux kernel
+* [PAL]Change FCE optimization to remove CPU perf hotspot due to memset
+* [PAL]Remove PAL setting forcedUserDataSpillThreshold
+* Update LLVM to trunk @336387
+
 ## 2018-7-12 update
 * Enable VK_EXT_direct_mode_display extension    
 * Implement VK_EXT_acquire_xlib_display extension   
