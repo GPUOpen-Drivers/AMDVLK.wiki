@@ -28,6 +28,9 @@
 * [PAL]Change FCE optimization to remove CPU perf hotspot due to memset
 * [PAL]Remove PAL setting forcedUserDataSpillThreshold
 * Update LLVM to trunk @336387
+* [LLVM]Waterfall instrinsics for non-uniform descriptor support
+* [LLVM]New tbuffer intrinsics with combined format
+
 
 ## 2018-7-12 update
 * Enable VK_EXT_direct_mode_display extension    
