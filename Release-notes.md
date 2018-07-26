@@ -1,3 +1,15 @@
+## 2018-7-26 update
+* Implement non-uniform descriptor index support
+* Add an option to do dynamic loop unroll
+* Fix dxvk: F.E.A.R. 3 black screen in menu
+* Fix dEQP-VK.spirv_assembly.type.scalar.u16.switch_* failure
+* Disable memory clause formation if forcing si-scheduler
+* [PAL]Update timingReport.py script
+* [LLPC]Move some functions in llpcInternal.h/.cpp to other proper files
+* [LLPC]Refine register settings
+* [XGL]Change the type of ConnectorId from int32 to uint32
+* [XGL]vkUpdateDescriptorSetWithTemplate(): move the loop over the GPUs into the UpdateEntryXXX() functions 
+
 ## 2018-7-20 update
 * Enable general variable pointer support
 * Enable VK_KHR_create_renderpass2 extension
