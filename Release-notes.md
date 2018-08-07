@@ -1,3 +1,18 @@
+## 2018-8-3 update
+* Enable VK_KHR_8bit_storage extension
+* Begin to add dpp (data parallel primitive) support for gfxip8/9 
+* Fix failure to parse some bad SPIR-V
+* Fix bugs in testShaders.py: compile_name is not set in asyc process; crash when shader number is less than 8  
+* Add option to prefix the ICD's multiple debugging paths
+* Fix an issue for MGPU that vkGetPhysicalDeviceXlibPresentationSupportKHR returns false when presentation is supported
+* Refine WaitForCompletion for Wayland support,  let wsa to wait event to fulfill doWait requirement
+* Update implementation for VK_EXT_acquire_xlib_display extension
+.     - Don’t build lease-related functions if the xcb-randr dev package used for driver build doesn’t support lease
+      - Dri3WindowSystem::AcquireScreenAccess returns error if lease is not supported at runtime
+* Implement Util::IsKeyPressed
+* Settings Refactor - convert the legacy settings config files to the new JSON format that is used by the DevDriver settings service
+* Fast clear eliminate performance optimization
+
 ## 2018-7-26 update
 * Implement non-uniform descriptor index support
 * Add an option to do dynamic loop unroll
