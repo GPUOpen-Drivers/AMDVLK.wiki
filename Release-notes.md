@@ -7,8 +7,8 @@
 * Fix an issue for MGPU that vkGetPhysicalDeviceXlibPresentationSupportKHR returns false when presentation is supported
 * Refine WaitForCompletion for Wayland support,  let wsa to wait event to fulfill doWait requirement
 * Update implementation for VK_EXT_acquire_xlib_display extension
-.     - Don’t build lease-related functions if the xcb-randr dev package used for driver build doesn’t support lease
-      - Dri3WindowSystem::AcquireScreenAccess returns error if lease is not supported at runtime
+     - Don’t build lease-related functions if the xcb-randr dev package used for driver build doesn’t support lease
+     - Dri3WindowSystem::AcquireScreenAccess returns error if lease is not supported at runtime
 * Implement Util::IsKeyPressed
 * Settings Refactor - convert the legacy settings config files to the new JSON format that is used by the DevDriver settings service
 * Fast clear eliminate performance optimization
