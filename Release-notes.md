@@ -1,3 +1,14 @@
+## 2018-8-15 update
+* Add some workarounds in llpc
+* Add option to prefix cache and debug file paths
+* Fix some issues in Util::IsKeyPressed implementation. Now GPU profiling could be triggered by pressing shift-F11
+* Updates ISettingsLoader interface to remove Device dependency and to use IndirectAllocator      
+* Clean up Linux VA partition initialization
+* Upgrade gpuopen  
+* Fix performance drop in Serious Sam
+* Fix some non-uniform descriptor waterfall problems in LLVM
+* Fix a regression in spvgen that shader log is removed by mistake
+
 ## 2018-8-3 update
 * Enable VK_KHR_8bit_storage extension
 * Begin to add dpp (data parallel primitive) support for gfxip8/9 
