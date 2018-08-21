@@ -1,3 +1,22 @@
+## 2018-8-17 update
+* Support non-uniform descriptor index for store operations
+* Enable non-uniform indexing support for VK_EXT_descriptor_indexing 
+* Add Wave32 support in LLPC subgroup arithmetic code path
+* Use python to generate subgroup arithmetic Op wrapper code in LLPC
+* Support re-parse command options in Llpc::Compiler.  It only works when all compiler instance are destroyed
+* Add dump compiler option in LLPC 
+* Add debug support with pipeline binary replacement     
+* Remove format A8B8G8R8_SRGB_PACK32 from support list in LLPC; Disable A2B10G10R10 patch on gfx9
+* Remove imported Jemalloc and disable jemalloc from CMake
+* [Raven]-Support UMC block perfcounters
+* Disable multisampled and depth/stencil PRT features 
+* Fix a potential build dependency issue of strings.cpp
+* Fix overhead of RGP capture in some applications
+* Fix VK_AMD_shader_info is broken on top of PAL NULL backend
+* Fix device groups enumeration for mGPU support  
+* Fix a witcher3  crash issue
+* Add some shift op tests to shaderdb 
+
 ## 2018-8-15 update
 * Add some workarounds in llpc
 * Add option to prefix cache and debug file paths
