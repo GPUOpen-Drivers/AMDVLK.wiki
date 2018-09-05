@@ -1,3 +1,17 @@
+## 2018-8-30 update
+* Update Vulkan headers to version 1.1.82
+* Enable VK_EXT_conservative_rasterization extension, only "Primitive overestimation" feature is supported
+* VK_EXT_descriptor_indexing: support non-uniform flag in image and atomic operations
+* Fix uniform_buffer_dynamic_array_non_uniform_access_* test failures on GFX6
+
+## 2018-8-24 update
+* Add Vega12 support
+* Educate LLPC on choosing better loop trip counts for loop unrolling  (Note: The change causes some performance drop in Dawn of War 3, will be fixed in following drop)
+* PAL fence refactoring (phase 1)
+* Add PAL support for VK_EXT_conservative_rasterization extension
+* Fix crash issue when running Doom with wine/dxvk
+* Fix build failure after make clean
+
 ## 2018-8-17 update
 * Support non-uniform descriptor index for store operations
 * Enable non-uniform indexing support for VK_EXT_descriptor_indexing 
