@@ -1,3 +1,11 @@
+## 2018-9-12 update
+* Pipeline/code object metadata refactoring using MsgPack
+* Enable direct display for console mode
+* Implement a graphics path for scaled copy in PAL.There are some CTS  failures,so force to use computer path for scaled copy first
+* Move GpuProfiler granularity from GpuProfilerPerfCounterConfig to GpuProfilerConfig as it is applies to traces as well 
+* Fix some CTS failures for Vega12
+* Remove support for graphics-only command buffers from PA
+
 ## 2018-8-30 update
 * Update Vulkan headers to version 1.1.82
 * Enable VK_EXT_conservative_rasterization extension, only "Primitive overestimation" feature is supported
