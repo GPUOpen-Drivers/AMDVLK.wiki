@@ -1,3 +1,18 @@
+## 2018-9-29 update
+* Enable VK_KHR_driver_properties extension
+* Implement direct display for console mode
+* Implement VK_KHR_shader_atomic_int64 extension
+* Replace buffer.load intrinsic with raw.buffer.load intrinsic in GS off-chip path
+* Add peephole optimizations for PHI's & vector operations, up to 6% performance improvement
+* Investigate DATA_AND_OFFSET mode for LOAD_*_REG_INDEX, Part #1
+* Add code object Database chunk to RGP traces. Part 1 of 2
+* Add new query to obtain the PCI bus id for a physical device
+* Add dest color key and src alpha blend support in graphics scaled copy path and enable the path
+* Support YCbCr plane of UYVY and YUY2 color filling
+* Add MGPU support to DynamicDescriptorData
+* Fix several crash/hang/corruption issues for running games on dxvk
+* Update llvm to 340950
+
 ## 2018-9-12 update
 * Pipeline/code object metadata refactoring using MsgPack
 * Implement direct display for console mode
