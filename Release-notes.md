@@ -1,6 +1,6 @@
 ## 2018-9-12 update
 * Pipeline/code object metadata refactoring using MsgPack
-* Enable direct display for console mode
+* Implement direct display for console mode
 * Implement a graphics path for scaled copy in PAL.There are some CTS  failures,so force to use computer path for scaled copy first
 * Move GpuProfiler granularity from GpuProfilerPerfCounterConfig to GpuProfilerConfig as it is applies to traces as well 
 * Fix some CTS failures for Vega12
