@@ -1,3 +1,19 @@
+## 2018-10-17 update
+* Update Vulkan headers to 1.1.86
+* Enable VK_KHR_shader_atomic_int64 extension
+* Enable VK_GOOGLE_decorate_string and VK_GOOGLE_hlsl_functionality1 extension
+* Remove VK_KHX_device_group
+* Refine wayland window system support in PAL
+* Add Indirect Function Support to PAL
+* Improve CPU performance hotspots that a large amount of time was spent in a few CmdUtil functions that RMW command memory
+* Improve handling of scratch memory in PAL
+* Add code object API Loader Events chunk to RGP traces, Part 2 of 2
+* Add the support for rotated copy in graphics scaled copy path
+* Enable gamma conversion in graphics scaled copy path
+* Improve GpaSession handling of per-draw granularity performance counters
+* [dxvk/wine] Fix Final Fantasy XII  missing text 
+* Fix peephole crash in the Witcher 3
+
 ## 2018-9-29 update
 * Enable VK_KHR_driver_properties extension
 * Implement direct display for console mode
