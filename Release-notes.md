@@ -1,5 +1,5 @@
 ## 2018-10-26 update
-* Fix an LLPC issue that loop invariant code motion does not work in certain cases when there are multiple push constant, seeing ~13% performance gain in  Serious Sam Fusion 4k - Low setting
+* Fix a LLPC issue that loop invariant code motion does not work in certain cases when there are multiple push constant, seeing ~13% performance gain in  Serious Sam Fusion 4k - Low setting
 * Fix llvm.amdgcn.fmed3.f16 doesn't work on gfx8, use min/max to emulate it
 * Move lowering optimizations to after patch phase
 * Enable building amdllpc on clang, including MacOS
