@@ -1,3 +1,5 @@
+Release notes are moved to  https://github.com/GPUOpen-Drivers/AMDVLK/releases since 2018-11-8
+ 
 ## 2018-10-26 update
 * Fix a LLPC issue that loop invariant code motion does not work in certain cases when there are multiple push constant, seeing ~13% performance gain in  Serious Sam Fusion 4k - Low setting
 * Fix llvm.amdgcn.fmed3.f16 doesn't work on gfx8, use min/max to emulate it
